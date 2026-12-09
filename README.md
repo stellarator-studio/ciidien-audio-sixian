@@ -16,6 +16,6 @@
 - `115/<級別>/<編號>-e<i>.mp3`：第 i 個例句（從 0 起算）。
 - `115/<級別>/<編號>-e<i>-<n>.mp3`：同一個例句為其他次方言再念的第 n 遍（1 = 六堆或美濃）。
 - 級別：0 基礎級、1 初級、2 中級、3 中高級、4 高級。編號同客委會詞表，例如 `1-4`。
-- `index.tsv`：每個檔對應的詞、長度，以及在原始合併音檔中的位置。
+- `clips.tsv`：每個原始合併音檔切出哪些檔、各從幾秒切到幾秒。由主 repo [ciidien](https://github.com/stellarator-studio/ciidien) 的 `data/audio/115-clips.tsv` 和 `scripts/audio-cut.py` 產生。
 
 網址：`https://stellarator-studio.github.io/ciidien-audio-sixian/115/0/1-4-w0.mp3`
